@@ -1,3 +1,5 @@
+<img width="1465" height="676" alt="sshot-2" src="https://github.com/user-attachments/assets/3a727b1c-8b88-4f2e-a735-bdac194776e8" />
+<img width="716" height="708" alt="sshot-4" src="https://github.com/user-attachments/assets/61606ecc-4980-45f2-a3d0-83358c73d191" />
 # HighPriorityLauncher
 
 A lightweight Windows application launcher designed to launch games and applications with **High Process Priority**.
